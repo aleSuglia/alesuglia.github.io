@@ -47,7 +47,7 @@ sections:
           <div style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 170px;">
             <img src="https://ui-avatars.com/api/?name=Joe+Kelliher&size=200&background=1565c0&color=fff&rounded=true" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
             <strong><a href="https://uk.linkedin.com/in/joseph-kelliher-a24a0b222" target="_blank" rel="noopener">Joe Kelliher</a></strong>
-            <span style="font-size: 0.85rem; color: #6b7280; margin-top: 0.35rem; line-height: 1.4;">Continual Learning for VLAs</span>
+            <span style="font-size: 0.85rem; color: #6b7280; margin-top: 0.35rem; line-height: 1.4;">Continual Learning for Robotics</span>
           </div>
           <div style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 170px;">
             <img src="https://ui-avatars.com/api/?name=Siddarth+Singh&size=200&background=1565c0&color=fff&rounded=true" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
@@ -65,9 +65,9 @@ sections:
             <span style="font-size: 0.85rem; color: #6b7280; margin-top: 0.35rem; line-height: 1.4;">Memory Architectures for Embodied AI</span>
           </div>
           <div style="display: flex; flex-direction: column; align-items: center; text-align: center; width: 170px;">
-            <img src="https://ui-avatars.com/api/?name=Mohammadreza+Dindarloo&size=200&background=1565c0&color=fff&rounded=true" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
-            <strong><a href="https://scholar.google.com/citations?user=MUvoM5QAAAAJ&hl=en" target="_blank" rel="noopener">Mohammadreza Dindarloo</a></strong>
-            <span style="font-size: 0.85rem; color: #6b7280; margin-top: 0.35rem; line-height: 1.4;">World Models for Embodied AI</span>
+            <img src="https://ui-avatars.com/api/?name=Hany+Hamed&size=200&background=1565c0&color=fff&rounded=true" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+            <strong><a href="https://hany606.github.io/" target="_blank" rel="noopener">Hany Hamed</a></strong>
+            <span style="font-size: 0.85rem; color: #6b7280; margin-top: 0.35rem; line-height: 1.4;">Continual Learning for Embodied AI</span>
           </div>
         </div>
 
@@ -101,10 +101,10 @@ sections:
       text: |-
         Current list of students who have worked with us: 
         ### Alumni
-        - **[George Pantazopoulos](https://gpantaz.github.io/)** (PhD, Graduated 2026)
-        - **[Malvina Nikandrou](https://malvinanikandrou.github.io/)** (PhD, Graduated 2026)
-        - **[Amit Parekh](https://scholar.google.com/citations?user=U9F78fMAAAAJ&hl=en)** (PhD, Graduated 2026)
-        - **[Javier Chiya Garcia](https://jchiyah.github.io/)** (PhD, Graduated 2025)
+        - **[George Pantazopoulos](https://gpantaz.github.io/)** (PhD, Graduated 2026; now at [SOFAIR Edinburgh](https://www.sofair.uk/))
+        - **[Malvina Nikandrou](https://malvinanikandrou.github.io/)** (PhD, Graduated 2026; now at [Adaption Labs](https://adaptionlabs.ai/))
+        - **[Amit Parekh](https://scholar.google.com/citations?user=U9F78fMAAAAJ&hl=en)** (PhD, Graduated 2026; now at [H Company](https://hcompany.ai/))
+        - **[Javier Chiya Garcia](https://jchiyah.github.io/)** (PhD, Graduated 2025; now at [Electric Twin](https://www.electrictwin.com/))
 
         ### Visiting Students and Interns
         - **[Riccardo Andrea Izzo](https://scholar.google.com/citations?user=7EMSspUAAAAJ&hl=it)** (Visiting from Polytechnic Milan)
